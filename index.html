@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e6">
+
+    <title>Malacca Trip Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <main class="page">
+
+        <section class="invitation-card">
+
+            <!-- Malacca Image -->
+            <div class="image-section">
+                <img src="https://dreamsbecomewings.com/wp-content/uploads/2023/07/MALACCA.png" alt="Beautiful Malacca">
+
+                <span class="image-label">
+                    A LITTLE GETAWAY
+                </span>
+            </div>
+
+            <!-- Invitation Content -->
+            <div class="content">
+
+                <p class="eyebrow">LET'S TAKE A BREAK</p>
+
+                <h1>
+                    Hey! Shall we go to
+                    <span>Malacca?</span>
+                </h1>
+
+                <p class="description">
+                    How about a little trip to Malacca?
+                    Let's explore the beautiful streets, enjoy
+                    some good food, and make some great memories together.
+                </p>
+
+                <div class="divider"></div>
+
+                <p class="question">Are you in?</p>
+
+                <div class="buttons">
+
+                    <button id="yesBtn" class="yes-btn">
+                        YES, LET'S GO!
+                    </button>
+
+                    <button id="maybeBtn" class="maybe-btn">
+                        Maybe Later
+                    </button>
+
+                </div>
+
+                <p class="footer-note">
+                    A simple trip, a great day, and good memories.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- YES MODAL -->
+
+    <div class="modal" id="tripModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" id="closeModal">&times;</button>
+
+            <p class="eyebrow">LET'S PLAN THE TRIP</p>
+
+            <h2>Great! Let's make it happen.</h2>
+
+            <p class="modal-description">
+                Choose your preferred date, time and starting point.
+            </p>
+
+            <form id="tripForm">
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    maxlength="100"
+                    required
+                >
+
+                <label for="tripDate">Preferred Date</label>
+
+                <input
+                    type="date"
+                    id="tripDate"
+                    required
+                >
+
+                <label for="tripTime">Preferred Time</label>
+
+                <input
+                    type="time"
+                    id="tripTime"
+                    required
+                >
+
+                <label for="startingPoint">Starting Point</label>
+
+                <input
+                    type="text"
+                    id="startingPoint"
+                    placeholder="Where should we meet?"
+                    maxlength="200"
+                    required
+                >
+
+                <button type="submit" id="confirmBtn" class="confirm-btn">
+                    CONFIRM TRIP
+                </button>
+
+            </form>
+
+            <p id="formMessage" class="form-message"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- MAYBE LATER MODAL -->
+
+    <div class="modal" id="maybeModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" id="closeMaybe">&times;</button>
+
+            <p class="eyebrow">NO PROBLEM!</p>
+
+            <h2>Maybe next time?</h2>
+
+            <p class="modal-description">
+                That's totally fine! Enter your name to send your response.
+            </p>
+
+            <form id="maybeForm">
+
+                <label for="maybeName">Your Name</label>
+
+                <input
+                    type="text"
+                    id="maybeName"
+                    placeholder="Enter your name"
+                    maxlength="100"
+                    required
+                >
+
+                <button type="submit" id="maybeSubmit" class="confirm-btn">
+                    SEND RESPONSE
+                </button>
+
+            </form>
+
+            <p id="maybeMessage" class="form-message"></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
